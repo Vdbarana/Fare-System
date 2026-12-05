@@ -30,6 +30,7 @@ def compute_fare(self, distance_km):
 @abstractmethod
 def describe(self):
     pass
+
 # ===== Jeepney class (Developer A) =====
 
 class Jeepney(Vehicle):
@@ -50,6 +51,7 @@ class Jeepney(Vehicle):
 
     def describe(self):
         return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
+
 class Jeepney(Vehicle):
     def __init__(self, plate_number, capacity, route):
         super().__init__(plate_number, capacity)
@@ -68,6 +70,7 @@ class Jeepney(Vehicle):
 
     def describe(self):
         return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
+
 
 # ===== Tricycle class (Developer B) =====
 # ===== Test code (Part 6 only) =====
